@@ -1,6 +1,6 @@
-📢 EventBoard: RTC-Driven Message Display System using LPC2148
+📢 ***EventBoard: RTC-Driven Message Display System using LPC2148***
 
-📖 Table of Contents
+📖 **Table of Contents**
 
 Project Overview
 Problem Statement
@@ -24,20 +24,20 @@ Future Enhancements
 Learning Outcomes
 Conclusion
 
-📖 Project Overview
+📖 **Project Overview**
 
 EventBoard is an Embedded Systems project developed to automate the display of predefined announcements at scheduled times using the LPC2148 ARM7 Microcontroller. The system uses the built-in Real-Time Clock (RTC) to maintain the current time and automatically display scheduled messages on a 16x2 LCD with a scrolling mechanism. The system supports 10 predefined messages stored in the microcontroller's memory. Users can enter a secure Admin Mode using a switch and password-protected keypad to edit the current time and select which messages should be active. When a scheduled message matches the RTC time, the corresponding message is displayed on the LCD, and a green LED indicates active schedule display mode. When no message is scheduled, the system displays the current time and room temperature measured using an LM35 temperature sensor through the LPC2148 ADC. A red LED indicates idle display mode. This project demonstrates practical implementation of Embedded C programming, ARM7 microcontroller interfacing, RTC-based scheduling, keypad interfacing, LCD interfacing, ADC operations, and password-based authentication.
 
-❗ Problem Statement
+❗ **Problem Statement**
 
 Traditional notice boards require manual updates whenever announcements, schedules, or important information change. This process consumes time and requires continuous human intervention. Additionally, users may miss important announcements if they are not present near the notice board at the time of display. There is a need for an automated, real-time message display system that can display predefined announcements at specific times without requiring manual intervention.
 
-💡 Proposed Solution
+💡 **Proposed Solution**
 
 This project introduces an RTC-driven automated message display system using the LPC2148 microcontroller. The system stores predefined messages in controller memory and uses the RTC to compare the current time with scheduled message timings. When a scheduled time matches, the corresponding message is automatically displayed on the 16x2 LCD with scrolling functionality. A password-protected Admin Mode allows authorized users to edit the RTC time and enable or disable messages using a keypad. 
 The system also integrates an LM35 temperature sensor to monitor room temperature and display it whenever no scheduled announcement is active.
 
-🎯 Objectives
+🎯 **Objectives**
 
 Automate the display of predefined announcements.
 Implement RTC-based scheduling using LPC2148.
@@ -49,7 +49,7 @@ Enable or disable scheduled messages through a keypad.
 Monitor room temperature using an LM35 sensor.
 Indicate operating status using green and red LEDs.
 
-⭐ Features
+⭐ **Features**
 
 RTC-Based Automatic Message Scheduling
 10 Predefined Messages
@@ -64,11 +64,11 @@ Green LED for Active Schedule Display
 Red LED for Idle Display Mode
 Modular Embedded C Programming
 
-🧩 Hardware Requirements
+🧩 **Hardware Requirements**
 
 Screenshot 2026-11-09 171705
 
-💻 Software Requirements
+💻 **Software Requirements**
 
 Embedded C Programming
 Keil uVision IDE
@@ -76,13 +76,13 @@ Keil C Compiler
 Flash Magic
 LPC2148 Microcontroller Programming
 
-🖼️ Block Diagram
+🖼️ **Block Diagram**
 
 The following block diagram illustrates the interaction between the LPC2148 microcontroller and its input/output peripherals.
 
 RTC-Driven Event Board System
 
-📸 Project Hardware
+📸 **Project Hardware**
 
 1000400154
 Main Controller
@@ -102,7 +102,7 @@ Green LED – Indicates active scheduled message display.
 Red LED – Indicates idle display mode.
 Buzzer – Additional alert hardware.
 
-⚙️ Working Principle
+⚙️ **Working Principle**
 
 Step 1 – System Initialization
 
@@ -143,7 +143,7 @@ The LPC2148 ADC reads the sensor output.
 The measured temperature is displayed on the LCD.
 The red LED is turned ON to indicate idle mode.
 
-🔐 Admin Mode
+🔐 **Admin Mode**
 
 Admin Mode provides authorized access to modify system settings.
 
@@ -162,7 +162,7 @@ Enable selected messages.
 Disable unwanted messages.
 Return to Normal Mode. Initially, all 10 predefined messages are enabled.
 
-⏰ RTC Time Editing
+⏰ **RTC Time Editing**
 
 The RTC time editing feature is designed to provide a fully user-interactive experience.
 
@@ -178,7 +178,7 @@ Confirm the entered time.
 Update the RTC with the new time.
 Return to the Admin Menu. The updated RTC time is used for subsequent message scheduling.
 
-📅 Message Scheduling
+📅 **Message Scheduling**
 
 The system supports 10 predefined messages stored in controller memory.
 
@@ -201,7 +201,7 @@ Predefined Messages
 image
 Note: Initially, all messages are selected.
 
-🌡️ Temperature Monitoring
+🌡️ **Temperature Monitoring**
 
 The LM35 temperature sensor is used to measure the surrounding room temperature.
 
@@ -211,7 +211,7 @@ The LPC2148 ADC reads the analog voltage.
 The controller converts the ADC reading into a temperature value.
 The measured temperature is displayed on the LCD during idle mode.
 
-🧩 Software Modules
+🧩 **Software Modules**
 
 The project can be organized into the following software modules:
 
@@ -228,7 +228,7 @@ LM35 Temperature Monitoring Module
 LED Control Module
 Buzzer Control Module
 
-📊 Results
+📊 **Results**
 
 The intended system operation includes:
 
@@ -240,7 +240,7 @@ Interactive RTC time modification.
 Room temperature monitoring using LM35.
 LED-based indication of active and idle modes. The implementation demonstrates the integration of multiple LPC2148 peripherals in a real-time embedded application.
 
-🚀 Applications
+🚀 **Applications**
 
 Educational Institutions
 Classrooms and Laboratories
@@ -251,7 +251,7 @@ Industrial Information Boards
 Railway and Bus Information Displays
 Automated Notice Boards
 
-✅ Advantages
+✅ **Advantages**
 
 Reduces manual announcement updates.
 Automatically displays scheduled information.
@@ -262,7 +262,7 @@ Provides temperature monitoring.
 Offers simple keypad-based operation.
 Demonstrates practical embedded system integration.
 
-🔮 Future Enhancements
+🔮 **Future Enhancements**
 
 Add EEPROM storage for messages and configuration.
 Implement wireless message updates using Wi-Fi.
@@ -273,7 +273,7 @@ Add date-based scheduling.
 Implement remote monitoring through a mobile application.
 Add multiple language support.
 
-📚 Learning Outcomes
+📚 **Learning Outcomes**
 
 ARM7 LPC2148 Microcontroller Programming
 Embedded C Programming
@@ -288,11 +288,11 @@ Real-Time Scheduling
 Peripheral Driver Development
 Embedded System Design
 
-🏁 Conclusion
+🏁 **Conclusion**
 
 The EventBoard project demonstrates the development of an automated message display system using the LPC2148 ARM7 microcontroller. By integrating RTC-based scheduling, LCD scrolling, keypad-based administration, password authentication, and temperature monitoring, the system provides an effective solution for displaying scheduled announcements. This project provides practical experience in Embedded C programming, ARM7 architecture, peripheral interfacing, and real-time embedded system development.
 
-🛠️ Technologies Used
+🛠️ **Technologies Used**
 
 Microcontroller: LPC2148 (ARM7)
 Programming Language: Embedded C
@@ -302,7 +302,7 @@ Input Device: Matrix Keypad and Switch
 Development IDE: Keil uVision
 Programming Tool: Flash Magic
 
-🙏 Acknowledgement
+🙏 **Acknowledgement**
 
 This project was developed as an Embedded Systems application to demonstrate RTC-based automated message scheduling, secure administration, LCD interfacing, and temperature monitoring using the LPC2148 ARM7 microcontroller.
 
